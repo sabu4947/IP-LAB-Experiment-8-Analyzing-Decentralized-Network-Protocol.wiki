@@ -59,6 +59,34 @@ The "tracker" of a P2P system is used to lookup which peers hold (or partially h
 The Distributed Hash Table (DHT) network is a feature in uTorrent that allows us to download torrents from other users who have not shared their torrent file. By enabling DHT, we can improve the stability of the torrent downloads and increase the number of sources for our file.
 
 
+4.f) Identify other peers involved in the communication
+
+![peers](https://github.com/sabu4947/IP-LAB-Experiment-8-Analyzing-Decentralized-Network-Protocol/assets/54542719/690d5a9e-29ca-4a93-9404-3620a24933e6)
+
+4.g) Try to identify the name of the file downloaded.
+
+![name a](https://github.com/sabu4947/IP-LAB-Experiment-8-Analyzing-Decentralized-Network-Protocol/assets/54542719/89ba4c27-4109-456d-b72d-bfa85a1f3756)
+
+In the filter, we can filter out 200-OK responses and see the data of the website.
+
+We can also see metadata of the file being transferred in the form of hash in the UDP filter
+
+![udp](https://github.com/sabu4947/IP-LAB-Experiment-8-Analyzing-Decentralized-Network-Protocol/assets/54542719/48537a15-4377-4d68-8f51-19152ec9c12d)
+
+5.)Try to export the 20% of data you have captured as traffic in Wireshark while downloading
+files in Torrent.
+
+To export - We can use the filter "bittorrent" and select all packets and export the selected
+packets
+
+
+
+
+
+
+
+
+
 
 
 
