@@ -81,6 +81,19 @@ packets
 
 ![bit](https://github.com/sabu4947/IP-LAB-Experiment-8-Analyzing-Decentralized-Network-Protocol/assets/54542719/54d9b77c-66bd-45e0-8486-321319d37417)
 
+6.)After the Download completes and when it starts seeding, open the Wireshark and analyze the information being transferred in that traffic. Document the difference in Network traffic.
+
+![seed](https://github.com/sabu4947/IP-LAB-Experiment-8-Analyzing-Decentralized-Network-Protocol/assets/54542719/d7c6a92c-aa8f-4e5c-beda-4a2739007196)
+
+
+![last](https://github.com/sabu4947/IP-LAB-Experiment-8-Analyzing-Decentralized-Network-Protocol/assets/54542719/54abdb41-7eab-4831-96ce-e3593d407230)
+
+
+Downloading - Downloading involves more varied requests for different pieces of the file.
+
+Seeding - Seeders mainly upload pieces of the file to other peers, and the uploading traffic is
+usually more consistent
+
 
 
 
