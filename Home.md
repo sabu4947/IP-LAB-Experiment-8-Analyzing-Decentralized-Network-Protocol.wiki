@@ -79,6 +79,9 @@ files in Torrent.
 To export - We can use the filter "bittorrent" and select all packets and export the selected
 packets
 
+![bit](https://github.com/sabu4947/IP-LAB-Experiment-8-Analyzing-Decentralized-Network-Protocol/assets/54542719/54d9b77c-66bd-45e0-8486-321319d37417)
+
+
 
 
 
