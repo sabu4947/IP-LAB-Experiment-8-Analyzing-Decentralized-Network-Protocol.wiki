@@ -50,9 +50,13 @@ BitTorrent is a peer-to-peer protocol, which means that the computers in a BitTo
 
 ![tracker status](https://github.com/sabu4947/IP-LAB-Experiment-8-Analyzing-Decentralized-Network-Protocol/assets/54542719/85ea68a7-3bfc-4e2d-82e0-830351961e3a)
 
+The "tracker" of a P2P system is used to lookup which peers hold (or partially hold) a given object. There are various designs for the tracker function, from a single-server tracker, to multiple-server tracker system, to DHT-based serverless systems.
+
 4.e) DHT Status
 
 ![dht status](https://github.com/sabu4947/IP-LAB-Experiment-8-Analyzing-Decentralized-Network-Protocol/assets/54542719/e88537d8-52a6-415e-a2c6-38a5c2bb40b5)
+
+The Distributed Hash Table (DHT) network is a feature in uTorrent that allows us to download torrents from other users who have not shared their torrent file. By enabling DHT, we can improve the stability of the torrent downloads and increase the number of sources for our file.
 
 
 
